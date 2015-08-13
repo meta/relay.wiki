@@ -1,4 +1,4 @@
-# Asked? Answered.
+This page is a collection of links to common questions that have been answered in an issue. Feel free to add a link here when closing out a "question" issue that has been answered.
 
 ## How to implement searching within a connection?
 
