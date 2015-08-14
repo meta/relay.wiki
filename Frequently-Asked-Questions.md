@@ -2,6 +2,15 @@
 
 This page is a collection of links to common questions that have been answered in an issue. Feel free to add a link here when closing out a "question" issue that has been answered.
 
+* [How To & Troubleshooting](#how-to-and-troubleshooting)
+  * [How to implement searching within a connection?](#how-to-implement-searching-within-a-connection)
+  * [Error running `npm test`](#error-running-npm-test)
+  * [Can I Use WebSockets Instead of XHR/fetch?](#can-i-use-websockets-instead-of-xhrfetch)
+* [Future Features](#future-features)
+  * [Does Relay Support Real-Time Updates](#does-relay-support-real-time-updates)
+
+---
+
 ### How To & Troubleshooting
 
 #### How to implement searching within a connection?
@@ -17,6 +26,8 @@ Asked in [#55](https://github.com/facebook/relay/issues/55) - Relay uses `jest` 
 #### Can I Use WebSockets Instead of XHR/fetch?
 
 Relay doesn't yet support real-time updates (see below), but you can [customize the network layer used by Relay](http://facebook.github.io/relay/docs/guides-network-layer.html#content).
+
+---
 
 ### Future Features
 
