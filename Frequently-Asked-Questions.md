@@ -2,7 +2,7 @@
 
 This page is a collection of links to common questions that have been answered in an issue. Feel free to add a link here when closing out a "question" issue that has been answered.
 
-* [How To & Troubleshooting](#how-to-and-troubleshooting)
+* [How To & Troubleshooting](#how-to--troubleshooting)
   * [How to implement searching within a connection?](#how-to-implement-searching-within-a-connection)
   * [Error running `npm test`](#error-running-npm-test)
   * [Can I Use WebSockets Instead of XHR/fetch?](#can-i-use-websockets-instead-of-xhrfetch)
