@@ -19,10 +19,6 @@ This page is a collection of links to common questions that have been answered i
 
 Answered in [#59](https://github.com/facebook/relay/issues/59).
 
-#### Error running `npm test`
-
-Asked in [#55](https://github.com/facebook/relay/issues/55) - Relay uses `jest` for testing, and the current version relies on node 0.10. The next version of `jest` will be compatible with recent versions and iojs, but for now you'll have to use `0.10.40` (when you install it, you may want to upgrade the version of `npm`).
-
 #### Can I Use WebSockets Instead of XHR/fetch?
 
 Relay doesn't yet support real-time updates (see below), but you can [customize the network layer used by Relay](http://facebook.github.io/relay/docs/guides-network-layer.html#content).
