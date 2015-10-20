@@ -23,14 +23,12 @@ Answered in [#59](https://github.com/facebook/relay/issues/59).
 
 Relay doesn't yet support real-time updates (see below), but you can [customize the network layer used by Relay](http://facebook.github.io/relay/docs/guides-network-layer.html#content).
 
+See related discussion at [#51](https://github.com/facebook/relay/issues/51).
+
 ---
 
 ### Future Features
 
 #### Does Relay Support Real-Time Updates?
 
-As described in the [blog post](http://facebook.github.io/react/blog/2015/08/11/relay-technical-preview.html), 
-
-> In collaboration with the GraphQL community, we're working to define a specification for subscriptions and provide support for them in Relay.
-
-See related discussion at [#51](https://github.com/facebook/relay/issues/51).
+Please see [this blog post](http://graphql.org/blog/subscriptions-in-graphql-and-relay/).
