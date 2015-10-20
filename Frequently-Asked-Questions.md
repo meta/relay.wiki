@@ -7,7 +7,7 @@ This page is a collection of links to common questions that have been answered i
   * [Error running `npm test`](#error-running-npm-test)
   * [Can I Use WebSockets Instead of XHR/fetch?](#can-i-use-websockets-instead-of-xhrfetch)
 * [Future Features](#future-features)
-  * [Does Relay Support Real-Time Updates](#does-relay-support-real-time-updates)
+  * [Does Relay Support Real-Time Updates?](#does-relay-support-real-time-updates)
 
 ---
 
