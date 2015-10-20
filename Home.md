@@ -1,3 +1,3 @@
-# Relay Technical Preview
+# Relay
 
 ![Relay](http://facebook.github.io/relay/img/logo.svg)
