@@ -6,6 +6,7 @@ This page is a collection of links to common questions that have been answered i
   * [How to implement searching within a connection?](#how-to-implement-searching-within-a-connection)
   * [Error running `npm test`](#error-running-npm-test)
   * [Can I Use WebSockets Instead of XHR/fetch?](#can-i-use-websockets-instead-of-xhrfetch)
+  * [How can I create or manipulate `Relay.QL`-queries during runtime?](#how-can-i-create-or-manipulate-relayql-queries-during-runtime)
 * [Future Features](#future-features)
   * [Does Relay Support Real-Time Updates?](#does-relay-support-real-time-updates)
 
@@ -24,6 +25,9 @@ Answered in [#59](https://github.com/facebook/relay/issues/59).
 Relay doesn't yet support real-time updates (see below), but you can [customize the network layer used by Relay](http://facebook.github.io/relay/docs/guides-network-layer.html#content).
 
 See related discussion at [#51](https://github.com/facebook/relay/issues/51).
+
+#### How can I create or manipulate `Relay.QL`-queries during runtime?
+Unfortunately it is not possible to create or manipulate `Relay.QL`-queries during runtime. The queries are transformed during compile time using `babel-relay-plugin`. This step annotates each field with metadata from the schema without which Relay can't process the query.
 
 ---
 
