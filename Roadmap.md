@@ -1,6 +1,6 @@
 This is a *tentative* roadmap of the high-level enhancements we're working on or planning for Relay. Note that we're using the issues page to track bugs and as a venue for discussing these enhancements with the community. If you're curious about one of the tasks below and we haven't already created an issue, feel free to file one!
 
-In progress:
+## In progress:
 * Support persisting data for offline use: @yuzhi.
 * Support deferred queries: [#288](https://github.com/facebook/relay/issues/288) by @wincent.
 * Field-level cache eviction and query tracking: [#537](https://github.com/facebook/relay/issues/537) by @joesavona.
@@ -10,7 +10,10 @@ In progress:
 * Support extracting queries at build time: @yungsters.
 * Create Relay dev tools: @kassens.
 
-Future enhancements (see also [issues tagged as 'enhancement'](https://github.com/facebook/relay/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement)):
+## Future enhancements:
+Smaller enhancements are [tagged with 'enhancement'](https://github.com/facebook/relay/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) and are a great place to start if you're interested in contributing. The following are some larger-scale changes that we plan to address:
+
+* Support multiple Relay contexts in the same JS environment, to support server rendering in OSS.
 * Simplify the mutations API: [#538](https://github.com/facebook/relay/issues/538).
 * Gracefully handle the lack of a network connection.
 * Support client/local state
