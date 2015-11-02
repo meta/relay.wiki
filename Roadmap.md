@@ -13,7 +13,7 @@ This is a *tentative* roadmap of the high-level enhancements we're working on or
 ## Future enhancements:
 Smaller enhancements are [tagged with 'enhancement'](https://github.com/facebook/relay/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) and are a great place to start if you're interested in contributing. The following are some larger-scale changes that we plan to address:
 
-* Support multiple Relay contexts in the same JS environment, to support server rendering in OSS.
+* Support multiple Relay contexts in the same JS environment: this is necessary for server rendering in OSS, and also simplifies the implementation of 'reset'.
 * Simplify the mutations API: [#538](https://github.com/facebook/relay/issues/538).
 * Gracefully handle the lack of a network connection.
 * Support client/local state
