@@ -19,4 +19,4 @@ Smaller enhancements are [tagged with 'enhancement'](https://github.com/facebook
 * Support client/local state
   * API for resolving fields locally: [#531](https://github.com/facebook/relay/issues/531).
   * Support querying & compiling client-only fields by extending the server schema, and a means for writing data for these fields into the cache: [#114](https://github.com/facebook/relay/issues/114).
-* Draw a clear distinction between Relay core (imperative APIs for data-fetching) and the React/Relay integration (declarative APIs such as RelayRootContainer and RelayContainer). This would allow experimentation and iteration within each layer. For example, it should be possible to use the Relay.Containers backed by Flux stores, or to reuse Relay core with your own container implementation.
+* Draw a clear distinction between Relay core (imperative APIs for data-fetching) and the React/Relay integration (declarative APIs such as RelayRootContainer and RelayContainer). This would allow experimentation and iteration within each layer.
