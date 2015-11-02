@@ -35,4 +35,4 @@ Unfortunately it is not possible to create or manipulate `Relay.QL`-queries duri
 
 #### Does Relay Support Real-Time Updates?
 
-Please see [this blog post](http://graphql.org/blog/subscriptions-in-graphql-and-relay/).
+Please see [this blog post](http://graphql.org/blog/subscriptions-in-graphql-and-relay/) - work on the Subscriptions is being tracked in [#541](https://github.com/facebook/relay/issues/541).
