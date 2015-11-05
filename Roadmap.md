@@ -9,7 +9,7 @@ This is a *tentative* roadmap of the high-level enhancements we're working on or
 * Support arbitrary root fields (avoids the need for a `viewer` wrapper field): [#112](https://github.com/facebook/relay/issues/112) by @steveluscher.
 * Support extracting queries at build time: @yungsters.
 * Create Relay dev tools: @kassens.
-* Make OSS Relay & React Native work together. #26 by @zpao, @spicyj, and others.
+* Make OSS Relay & React Native work together: #26 by @zpao, @spicyj, and others.
 
 ## Future enhancements:
 Smaller enhancements are [tagged with 'enhancement'](https://github.com/facebook/relay/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) and are a great place to start if you're interested in contributing. The following are some larger-scale changes that we plan to address:
