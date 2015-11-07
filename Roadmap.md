@@ -10,14 +10,15 @@ This is a *tentative* roadmap of the high-level enhancements we're working on or
 * Support extracting queries at build time: @yungsters.
 * Create Relay dev tools: @kassens.
 * Make OSS Relay & React Native work together: #26 by @zpao, @spicyj, and others.
+* Support multiple Relay contexts in the same JS environment (for server rendering): [#558](https://github.com/facebook/relay/issues/558). by @devknoll (contributor).
 
 ## Future enhancements:
 Smaller enhancements are [tagged with 'enhancement'](https://github.com/facebook/relay/issues?q=is%3Aopen+is%3Aissue+label%3Aenhancement) and are a great place to start if you're interested in contributing. The following are some larger-scale changes that we plan to address:
 
-* Support multiple Relay contexts in the same JS environment: this is necessary for server rendering in OSS, and also simplifies the implementation of 'reset'.
+
 * Simplify the mutations API: [#538](https://github.com/facebook/relay/issues/538).
 * Gracefully handle the lack of a network connection.
 * Support client/local state
   * API for resolving fields locally: [#531](https://github.com/facebook/relay/issues/531).
   * Support querying & compiling client-only fields by extending the server schema, and a means for writing data for these fields into the cache: [#114](https://github.com/facebook/relay/issues/114).
-* Draw a clear distinction between Relay core (imperative APIs for data-fetching) and the React/Relay integration (declarative APIs such as RelayRootContainer and RelayContainer). This would allow experimentation and iteration within each layer.
+* Draw a clear distinction between Relay core (imperative APIs for data-fetching) and the React/Relay integration (declarative APIs such as RelayRootContainer and RelayContainer). This would allow experimentation and iteration within each layer. [#559](https://github.com/facebook/relay/issues/559).
