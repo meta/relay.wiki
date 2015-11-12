@@ -4,7 +4,6 @@ This is a *tentative* roadmap of the high-level enhancements we're working on or
 * Support persisting data for offline use: @yuzhi.
 * Support deferred queries: [#288](https://github.com/facebook/relay/issues/288) by @wincent.
 * Field-level cache eviction and query tracking: [#537](https://github.com/facebook/relay/issues/537) by @joesavona.
-* Simpler/faster query representation via plain objects: [#530](https://github.com/facebook/relay/issues/530) by @joesavona.
 * Real-time updates via an event-based Subscription API: [#541](https://github.com/facebook/relay/issues/541) by @skevy (contributor).
 * Support arbitrary root fields (avoids the need for a `viewer` wrapper field): [#112](https://github.com/facebook/relay/issues/112) by @steveluscher.
 * Support extracting queries at build time: @yungsters.
