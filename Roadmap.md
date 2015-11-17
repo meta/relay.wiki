@@ -18,6 +18,6 @@ Smaller enhancements are [tagged with 'enhancement'](https://github.com/facebook
 * Simplify the mutations API: [#538](https://github.com/facebook/relay/issues/538).
 * Gracefully handle the lack of a network connection.
 * Support client/local state
-  * API for resolving fields locally: [#531](https://github.com/facebook/relay/issues/531).
+  * API for resolving fields locally: [#431](https://github.com/facebook/relay/issues/431).
   * Support querying & compiling client-only fields by extending the server schema, and a means for writing data for these fields into the cache: [#114](https://github.com/facebook/relay/issues/114).
 * Draw a clear distinction between Relay core (imperative APIs for data-fetching) and the React/Relay integration (declarative APIs such as RelayRootContainer and RelayContainer). This would allow experimentation and iteration within each layer. [#559](https://github.com/facebook/relay/issues/559).
