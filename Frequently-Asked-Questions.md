@@ -8,7 +8,7 @@ This page is a collection of links to common questions that have been answered i
   * [Can I Use WebSockets Instead of XHR/fetch?](#can-i-use-websockets-instead-of-xhrfetch)
   * [How can I create or manipulate `Relay.QL`-queries during runtime?](#how-can-i-create-or-manipulate-relayql-queries-during-runtime)
 * [Future Features](#future-features)
-  * [Cache Eviction](#cache-eviction-apis)
+  * [Cache Eviction](#memory-management--cache-eviction-apis)
   * [Does Relay Support Real-Time Updates?](#does-relay-support-real-time-updates)
 
 ---
