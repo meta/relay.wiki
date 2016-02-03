@@ -1,14 +1,14 @@
 # H1 2016
 
-These reflect the current plans of Relay Team as of the [2 February 2016 Sync](https://github.com/facebook/relay/wiki/2016-02-02-Relay-Team-Sync-Notes). For the latest information as plans evolve, see the [Meeting Notes](https://github.com/facebook/relay/wiki/Meeting-notes).
+These reflect the current plans of Relay Team as of the [2 February 2016 Sync](https://github.com/facebook/relay/wiki/2016-02-02-Relay-Team-Sync-Notes). For the latest information as plans evolve, see the [Meeting Notes](https://github.com/facebook/relay/wiki/Meeting-notes). 
 
 ## Themes
 
 * Mobile First: support React Native product teams at Facebook.
-* Performance
-* Simplicity with a predictable degrees of correctness.
-  * Balancing sophistication vs iteration speed.
-* Provide low-level primitives so that product teams and OSS users can build tooling on top (as they can with React).
+* Performance 
+* Simplicity with predictable degrees of correctness.
+  * Balancing product sophistication vs speed of iteration on Relay core.
+* Provide low-level primitives so that product teams and OSS users can build tooling in user space (as they can with React).
 * Reduce support costs:
   * Identify and address common types of issues.
   * Simplify the API and improve documentation to help developers understand the framework better.
@@ -21,12 +21,12 @@ These reflect the current plans of Relay Team as of the [2 February 2016 Sync](h
 * Persisted queries.
 * RelayConnection API.
 * Open source plan.
+* Run Relay core in a web worker.
 
 ## Potential Projects
 
+* Split Relay core and react-relay; core provides basic primitives to build tools in userspace. (see #558, #559)
 * Improve disk cache hit rates.
-* Split Relay core and react-relay; core provides basic primitives to build tools in userspace.
-* Run Relay core in a web worker.
 * Investigate "persisted"/native cache readers (read from cache in native code).
 * Reduce memory usage (improve garbage collection or rethink).
 * Potential improved integration with React.
