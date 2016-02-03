@@ -4,8 +4,4 @@ Starting February 2016, the Relay Team at Facebook intends to publish notes from
 
 # Archive
 
-* Forthcoming
-
-# Scheduled meetings
-
-* 2016-02-02 Relay Team Sync Notes
+* [2016-02-02 Relay Team Sync Notes](https://github.com/facebook/relay/wiki/2016-02-02-Relay-Team-Sync-Notes)
