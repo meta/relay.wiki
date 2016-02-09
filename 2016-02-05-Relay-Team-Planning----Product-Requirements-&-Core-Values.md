@@ -1,6 +1,6 @@
 # Agenda
 
-This was a brainstorming session amongst the core team with the goal of cataloging pain points and outstanding feature requests for product developers using Relay. We also discussed the high-level value proposition of Relay and what does/doesn't matter to users.
+This was a brainstorming session amongst the core team with the goal of cataloging pain points and outstanding feature requests for product developers using Relay. We also discussed the high-level value proposition of Relay.
 
 # Product Requirements
 
