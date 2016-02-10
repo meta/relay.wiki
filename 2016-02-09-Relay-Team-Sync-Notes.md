@@ -6,7 +6,7 @@
 
 - @josephsavona
   - Helping @yungsters ship persisted queries experiment.
-  - Landed open source PR to contextual Relay state in containers.
+  - Landed open source PR to contextualize Relay state in containers.
     - Big step toward contextual state (needed if people want server rendering).
   - GC fixes.
   - Longer-term planning.
