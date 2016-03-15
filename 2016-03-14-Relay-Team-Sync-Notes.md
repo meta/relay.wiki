@@ -10,13 +10,13 @@ No sync last week, much of the team was remote.
 * [@steveluscher](https://github.com/steveluscher)
   * ReactNative + Relay OSS are now compatible!
   * Oncall
-  * RelayConnection regressed TTI, doesn't make sense, digging in
+  * Continuing RelayConnection work
 * [@wincent](https://github.com/wincent)
   * Low-level mutation API (RelayGraphQLMutation)
   * Adding documentation to mutations
   * Turning on validation for internal mutations
 * [@kassens](https://github.com/kassens)
-  * Diff queries slow on large lists - investigating, likely have to add back an optimization we removed during a refactor
+  * Diff queries slow on large lists, investigating
   * Supporting internal product teams
 * [@yungsters](https://github.com/yungsters)
   * Cleaning up codebase
@@ -24,13 +24,11 @@ No sync last week, much of the team was remote.
     * Logging issue
     * Web stuff
 * [@yuzhi](https://github.com/yuzhi)
-  * Support FB GraphQL feature of skipping null fields in GraphQL response ("strip nulls")
-    * 3.8% win for bytes down
+  * Support FB GraphQL feature of skipping null fields in GraphQL response
   * Fix for reusing client IDs
   * Relay office hours
 * [@josephsavona](https://github.com/josephsavona)
-  * Shipped contextual Relay
-    * Go get your server rendering!
+  * Shipped contextual Relay - next step server rendering!
   * Rough proposal for [Relay Core / `react-relay` split](https://github.com/facebook/relay/issues/559)
   * Proof of concept for not doing query tracking (perf positive), not having paths (perf neutral)
   * Fixed non-`nodes` plural root calls in OSS
