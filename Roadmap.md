@@ -24,13 +24,13 @@ These reflect the current plans of Relay Team as of the [14 March 2016 Sync](htt
 
 ## Potential Projects
 
-* Split Relay core and react-relay; core provides basic primitives to build tools in userspace. (see #558, #559)
-* Improve disk cache hit rates.
+* Split Relay core and react-relay; core provides basic primitives to build tools in userspace. (#559)
 * Investigate "persisted"/native cache readers (read from cache in native code).
 * Reduce memory usage (improve garbage collection or rethink).
 * Potential improved integration with React.
-* Local schema and/or Redux integration.
 * Support TTL or some other cache expiration policy.
+* Local schema and/or Redux integration.
+
 
 # Archive
 
