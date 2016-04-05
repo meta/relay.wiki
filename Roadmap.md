@@ -15,13 +15,12 @@ These reflect the current plans of Relay Team as of the [2 February 2016 Sync](h
 
 ## Current Projects
 
-* Centralizing and streamlining internal code sharing across projects.
+
 * Improve mutations.
-* Improve disk cache integration in Relay core (example: rethink `onReadyStateChange` callback).
 * Persisted queries.
 * RelayConnection API.
-* Open source plan.
-* Run Relay core in a web worker.
+* Unified response handling (GraphMode).
+* Simpler/faster core (#559, also ideas in [Potential Projects](https://github.com/facebook/relay/wiki/Roadmap#potential-projects)).
 
 ## Potential Projects
 
