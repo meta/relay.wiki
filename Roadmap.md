@@ -1,6 +1,6 @@
 # H1 2016
 
-These reflect the current plans of Relay Team as of the [2 February 2016 Sync](https://github.com/facebook/relay/wiki/2016-02-02-Relay-Team-Sync-Notes). For the latest information as plans evolve, see the [Meeting Notes](https://github.com/facebook/relay/wiki/Meeting-notes). 
+These reflect the current plans of Relay Team as of the [14 March 2016 Sync](https://github.com/facebook/relay/wiki/2016-03-14-Relay-Team-Sync-Notes). For the latest information as plans evolve, see the [Meeting Notes](https://github.com/facebook/relay/wiki/Meeting-notes). 
 
 ## Themes
 
