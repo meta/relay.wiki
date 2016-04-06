@@ -1,4 +1,4 @@
 - [Home](https://github.com/facebook/relay/wiki)
 - [FAQ](https://github.com/facebook/relay/wiki/Frequently-Asked-Questions)
-- [Roadmap](https://github.com/facebook/relay/wiki/Roadmap)
-- [Meeting notes](https://github.com/facebook/relay/wiki/Meeting-notes)
+- [Roadmaps](https://github.com/facebook/relay/tree/master/meta/roadmaps)
+- [Meeting notes](https://github.com/facebook/relay/tree/master/meta/meeting-notes)
